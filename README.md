@@ -12,7 +12,17 @@ Web personal y portfolio de Alberto García Aparicio (Data Tech Lead), publicada
 | `favicon.svg` | Icono de la pestaña. |
 | `images/alberto-retrato.jpg` | Retrato del hero (560×700, recortado de la foto original). |
 | `images/tcaest.jpg` | Captura de TCE Doris para la sección de proyectos personales. |
+| `images/og.jpg` | Imagen para compartir en redes (Open Graph / Twitter), 1200×630. |
 | `*.pdf` | CV, TFG y TFM enlazados desde la página. |
+| `robots.txt` | Permite el rastreo de todo el sitio e indica dónde está el sitemap. |
+| `sitemap.xml` | Lista de URLs para los buscadores (portada, TFM y TFG). |
+| `llms.txt` | Resumen del sitio para asistentes de IA. Opcional: Google no lo usa. |
+| `404.html` | Página de error que GitHub Pages sirve para rutas inexistentes (`noindex`). |
+
+## SEO
+
+- Datos estructurados JSON-LD (`@graph`: Person, WebSite, ProfilePage y las dos tesis) en el `<head>` de `index.html`.
+- Al cambiar contenido relevante, actualizar `dateModified` en el JSON-LD y `<lastmod>` en `sitemap.xml`.
 
 Sin frameworks, sin build y sin dependencias: HTML, CSS y JS plano. Solo carga las fuentes Geist desde Google Fonts.
 

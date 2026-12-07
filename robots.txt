@@ -1,0 +1,17 @@
+# Web personal de Alberto García Aparicio
+# Todo el sitio es público y rastreable.
+
+User-agent: *
+Allow: /
+
+# Buscadores con IA: citación en ChatGPT Search, Claude y Perplexity
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://albertogarcia0.github.io/sitemap.xml
