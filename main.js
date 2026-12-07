@@ -34,7 +34,7 @@ links.forEach((a) => { const s = document.querySelector(a.getAttribute('href'));
 document.querySelectorAll('#top, #que-hago, #como-trabajo, #stack').forEach((s) => spy.observe(s));
 
 // Fade-in on scroll
-const revealables = document.querySelectorAll('.section-head, .job, .feature, .card, .edu-item, .stack-group, .cap, .principles li, .showcase, .about-body, .pipeline');
+const revealables = document.querySelectorAll('.section-head, .job, .feature, .card, .edu-item, .stack-group, .cap, .principles li, .showcase, .about-body, .pipeline, .cert-card');
 const reveal = new IntersectionObserver((entries) => {
   for (const entry of entries) {
     if (entry.isIntersecting) { entry.target.classList.add('in'); reveal.unobserve(entry.target); }
