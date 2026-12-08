@@ -237,12 +237,12 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .feature-main { padding: 38px 40px 34px; }
 .feature-side { padding: 38px 30px; border-left: 1px solid var(--line); background: color-mix(in srgb, var(--accent-soft) 35%, var(--surface)); }
 .tag-line { color: var(--accent); margin-bottom: 12px; text-transform: uppercase; letter-spacing: .05em; font-size: 12px; }
-.feature h3 { font-size: clamp(22px, 2.4vw, 28px); margin-bottom: 18px; }
+.feature h3, .feature h1 { font-size: clamp(22px, 2.4vw, 28px); margin-bottom: 18px; }
 .feature p { color: var(--ink-2); }
 .feature strong { color: var(--ink); font-weight: 600; }
 .axes { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 22px 0 8px; }
 .axes > div { border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px 4px; background: var(--bg); }
-.axes h4 { font-size: 15.5px; margin-bottom: 8px; }
+.axes h4, .axes h2 { font-size: 15.5px; margin-bottom: 8px; }
 .axes p { font-size: 15px; }
 .feature-links { margin: 18px 0 0; }
 .link-arrow { font-weight: 500; color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--accent); padding-bottom: 2px; }

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TFM · SHARK: agentes de IA para BI en entornos GRC · Alberto García Aparicio</title>
+  <meta name="description" content="Trabajo de Fin de Máster de Alberto García Aparicio: solución BI sobre S3, Glue, Redshift y Power BI y un orquestador de 4 agentes de IA con revisión humana.">
+  <meta name="author" content="Alberto García Aparicio">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://albertogarcia0.github.io/tfm/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Alberto García Aparicio">
+  <meta property="og:title" content="TFM · SHARK: agentes de IA para BI">
+  <meta property="og:description" content="Máster en BI y Big Data, 2026. Cuatro agentes de IA que llevan el desarrollo BI de la especificación al dashboard, sobre AWS y Power BI.">
+  <meta property="og:url" content="https://albertogarcia0.github.io/tfm/">
+  <meta property="og:image" content="https://albertogarcia0.github.io/images/tfm.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="627">
+  <meta property="og:image:alt" content="SHARK: agentes de IA para desarrollar BI en entornos GRC">
+  <meta property="og:locale" content="es_ES">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="TFM · SHARK: agentes de IA para BI">
+  <meta name="twitter:image" content="https://albertogarcia0.github.io/images/tfm.png">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Thesis",
+    "@id": "https://albertogarcia0.github.io/#tfm",
+    "name": "SHARK: agentes de IA para desarrollar BI en entornos GRC",
+    "description": "Trabajo de Fin de Máster en Business Intelligence y Big Data: solución BI sobre S3, Glue, Redshift y Power BI y un orquestador de agentes de IA que automatiza el ciclo de desarrollo BI.",
+    "inSupportOf": "Máster en Business Intelligence y Big Data",
+    "author": { "@type": "Person", "@id": "https://albertogarcia0.github.io/#person", "name": "Alberto García Aparicio", "url": "https://albertogarcia0.github.io/" },
+    "datePublished": "2026",
+    "inLanguage": "es",
+    "url": "https://albertogarcia0.github.io/tfm/",
+    "image": "https://albertogarcia0.github.io/images/tfm.png",
+    "encoding": {
+      "@type": "MediaObject",
+      "contentUrl": "https://albertogarcia0.github.io/TFM_Alberto_Garcia_Aparicio.pdf",
+      "encodingFormat": "application/pdf"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" aria-label="Alberto García Aparicio, inicio">
+        <span class="brand-mark" aria-hidden="true">AG</span>
+        <span class="brand-name">Alberto García Aparicio</span>
+      </a>
+      <a class="btn btn-small" href="/TFM_Alberto_Garcia_Aparicio.pdf" target="_blank" rel="noopener">TFM&nbsp;PDF</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section">
+      <div class="wrap">
+        <article class="feature">
+          <div class="feature-main">
+            <p class="tag-line mono">TFM · Máster en BI y Big Data · 2026</p>
+            <h1>SHARK: agentes de IA para desarrollar BI en entornos GRC</h1>
+            <p>Solución de Business Intelligence para información de Gobierno, Riesgo y Cumplimiento sobre la arquitectura <strong>S3 → Glue → Redshift → Power BI</strong>, trabajada en dos ejes.</p>
+            <div class="axes">
+              <div>
+                <h2>Eje 1 · Panel de riesgo operacional</h2>
+                <p>Ciclo BI completo y manual: definición de KPIs, análisis de datos, ETL en Glue con PySpark, carga en Redshift, modelo semántico y panel en Power BI. Cada KPI se contrasta contra Redshift y los datos de cliente se anonimizan.</p>
+              </div>
+              <div>
+                <h2>Eje 2 · Orquestador SHARK</h2>
+                <p>Un orquestador coordina 4 subagentes especializados. No escribe código: decide la fase, pasa solo el contexto mínimo, valida contratos y se detiene en los puntos de control humanos.</p>
+              </div>
+            </div>
+
+            <ol class="phases" aria-label="Fases del ciclo SHARK">
+              <li><b>S</b><span>Specs-driven</span></li>
+              <li><b>H</b><span>Hub</span></li>
+              <li><b>A</b><span>Analytics pipelines</span></li>
+              <li><b>R</b><span>Reports</span></li>
+              <li><b>K</b><span>Knowledge</span></li>
+            </ol>
+
+            <dl class="agents">
+              <div><dt class="mono">bi-spec</dt><dd>Convierte un pitch de Jira en una especificación técnica, casos de prueba y el borrador del ETL.</dd></div>
+              <div><dt class="mono">star-model</dt><dd>Diseña la consulta canónica del modelo en estrella y valida relaciones y filtros.</dd></div>
+              <div><dt class="mono">etl-pipeline-agent</dt><dd>Genera los jobs RAW y Analytics, las migraciones de Redshift y el refresco de Power BI.</dd></div>
+              <div><dt class="mono">dashboards-pbip</dt><dd>Construye o audita el proyecto PBIP: medidas DAX, relaciones, visuales e informe de revisión.</dd></div>
+            </dl>
+
+            <p class="feature-links">
+              <a class="btn" href="/TFM_Alberto_Garcia_Aparicio.pdf" target="_blank" rel="noopener">Leer el TFM completo (PDF, 7&nbsp;MB)</a>
+              <a class="link-arrow" href="/#proyectos">Más proyectos</a>
+            </p>
+          </div>
+          <aside class="feature-side" aria-label="Resultados del caso de demostración de SHARK">
+            <p class="side-title mono">Caso de demostración</p>
+            <div class="big-stat"><span>55&nbsp;min</span><small>de workflow multiagente</small></div>
+            <div class="big-stat"><span>≈&nbsp;2&nbsp;h</span><small>sesión total frente a 40&nbsp;h estimadas</small></div>
+            <ul class="mini-list mono">
+              <li><b>2</b> jobs ETL</li>
+              <li><b>2</b> migraciones SQL</li>
+              <li><b>5</b> métodos de test</li>
+              <li><b>9</b> medidas DAX</li>
+              <li><b>2</b> páginas</li>
+              <li><b>17</b> visuales</li>
+            </ul>
+            <p class="fine">Un único caso medido, con revisión humana en cada fase. No es una ley general de productividad.</p>
+            <p class="side-title mono side-gap">Stack</p>
+            <ul class="chips chips-sm"><li>S3</li><li>Glue</li><li>Redshift</li><li>Power BI</li><li>PBIP</li><li>Agentes IA</li></ul>
+          </aside>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© 2026 Alberto García Aparicio · Ciudad Real</span>
+      <a href="/">Web y contacto →</a>
+    </div>
+  </footer>
+</body>
+</html>

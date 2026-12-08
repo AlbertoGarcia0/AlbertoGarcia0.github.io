@@ -5,7 +5,7 @@
 ## Páginas
 
 - [Web personal y portfolio](https://albertogarcia0.github.io/): experiencia, proyectos, certificaciones, formación y contacto.
-- [TFM: SHARK, agentes de IA para desarrollar BI en entornos GRC](https://albertogarcia0.github.io/TFM_Alberto_Garcia_Aparicio.pdf): Máster en Business Intelligence y Big Data, 2026.
+- [TFM: SHARK, agentes de IA para desarrollar BI en entornos GRC](https://albertogarcia0.github.io/tfm/): Máster en Business Intelligence y Big Data, 2026.
 - [TFG: BIKOI, cuadros de mando con KPIs y una web para validarlos](https://albertogarcia0.github.io/TFG_Alberto_Garcia_Aparicio.pdf): Grado en Ingeniería Informática, Universidad de Castilla-La Mancha, 2023.
 
 ## Datos clave
@@ -17,5 +17,5 @@
 
 ## Perfiles
 
-- LinkedIn: https://www.linkedin.com/in/alberto-garc%C3%ADa-aparicio/
+- LinkedIn: https://www.linkedin.com/in/alberto-garcia-aparicio/
 - GitHub: https://github.com/AlbertoGarcia0

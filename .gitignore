@@ -5,3 +5,7 @@ node_modules/
 .env
 .vscode/
 .playwright-mcp/
+
+# Copias locales de perfiles (datos personales)
+*LinkedIn*.html
+*LinkedIn_files/
